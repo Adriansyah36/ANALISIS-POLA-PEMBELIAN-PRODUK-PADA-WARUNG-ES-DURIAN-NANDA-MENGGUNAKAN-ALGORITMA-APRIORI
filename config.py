@@ -47,7 +47,7 @@ OUTPUT_DIR = DATA_DIR / "output"
 DEFAULT_RAW_DATASET = DATA_DIR / "Rekap_Nota_Mentah.csv"
 
 # Data biner hasil preprocessing sebelumnya (tetap didukung).
-DEFAULT_DATASET = BASE_DIR / "Data_Siap_Mining.csv"
+DEFAULT_DATASET = DATA_DIR / "Data_Siap_Mining.csv"
 
 
 # ==========================================

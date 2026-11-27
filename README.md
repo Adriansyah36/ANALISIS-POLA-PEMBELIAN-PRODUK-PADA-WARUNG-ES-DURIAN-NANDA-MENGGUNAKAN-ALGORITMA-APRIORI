@@ -80,11 +80,13 @@ project_apriori_es_durian_nanda/
 ├── config.py                   # Konfigurasi parameter Apriori, path, & identitas proyek
 ├── run_pipeline.py             # Skrip CLI untuk menjalankan pipeline & ekspor Excel
 ├── penjelasan_algoritma.py     # Skrip demonstrasi cara kerja algoritma step-by-step
-├── Data_Siap_Mining.csv        # Dataset transaksi biner siap mining
 ├── requirements.txt            # Daftar dependensi pustaka Python
 ├── pytest.ini                  # Konfigurasi pengujian unit (Pytest)
 ├── data/
-│   ├── Rekap_Nota_Mentah.csv   # Dataset rekapitulasi 1.469 nota transaksi mentah
+│   ├── Rekap_Nota_Mentah.csv   # Dataset rekapitulasi 1.469 nota transaksi mentah (CSV)
+│   ├── Data_Siap_Mining.csv    # Dataset transaksi biner siap mining (CSV)
+│   ├── Mentah_2401020108.xlsx  # Dataset nota transaksi mentah (Excel)
+│   ├── SiapMining_2401020108.xlsx # Dataset transaksi siap mining (Excel)
 │   └── output/                 # Hasil ekspor laporan Excel (Hasil_Analisis_Apriori.xlsx)
 ├── src/
 │   ├── data_loader.py          # Pembacaan dataset CSV dan Excel (.xlsx/.xlsm)
@@ -97,7 +99,7 @@ project_apriori_es_durian_nanda/
 │   ├── export_results.py       # Pembuatan laporan multi-sheet Excel & CSV
 │   └── pipeline.py             # Orkestrasi end-to-end seluruh tahapan analisis
 ├── tests/                      # Unit tests untuk menguji akurasi algoritma & pipeline
-└── docs/                       # Dokumentasi teknis, grafik hasil, & screenshot aplikasi
+└── docs/                       # Dokumentasi teknis & screenshot aplikasi
 ```
 
 ---
